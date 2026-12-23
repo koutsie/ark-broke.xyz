@@ -1,23 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ark broke my psp wtf?</title>
+  <meta name="description" content="How to install ARK on a PSP, and arkcheck, which tells you if it is installed right.">
+  <meta property="og:title" content="ark broke my psp wtf?">
+  <meta property="og:description" content="How to install ARK on a PSP, and arkcheck, which tells you if it is installed right.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ark-broke.xyz/">
+  <meta property="og:image" content="https://ark-broke.xyz/images/ARKCHECK.png">
+  <meta name="theme-color" content="#111111">
+  <link rel="canonical" href="https://ark-broke.xyz/">
+  <link rel="icon" href="images/icon.png">
   <script data-collect-dnt="true" async src="https://lemon-api.the-sauna.icu/latest.js"></script>
   <style>
+    :root { color-scheme: dark; }
+
     body {
       font-family: "Courier New", Courier, monospace;
-      color: #111;
-      background: #fff;
+      color: #ddd;
+      background: #111;
     }
 
+    a { color: #b9a5ff; }
 
+    a:visited { color: #d3a5e8; }
 
     .shimmer-text {
       display: inline-block;
       font-size: 1.65em;
-      color: #210a4a;
+      color: #d9ccff;
       font-weight: 700;
       text-decoration: underline;
       text-decoration-thickness: 2px;
@@ -26,26 +40,26 @@
       border-radius: 8px;
       background: transparent;
       text-shadow:
-        0 0 6px rgba(123, 104, 238, 0.85),
+        0 0 6px rgba(142, 110, 255, 0.85),
         0 0 16px rgba(106, 90, 205, 0.6),
-        0 0 30px rgba(72, 61, 139, 0.35);
+        0 0 30px rgba(98, 70, 220, 0.35);
       transition: text-shadow 0.4s ease, transform 0.4s ease;
       animation: glow 3s ease-in-out infinite;
     }
 
     @keyframes glow {
       0% {
-        text-shadow: 0 0 4px rgba(123, 104, 238, 0.6), 0 0 12px rgba(106, 90, 205, 0.45), 0 0 20px rgba(72, 61, 139, 0.22);
+        text-shadow: 0 0 4px rgba(142, 110, 255, 0.6), 0 0 12px rgba(106, 90, 205, 0.45), 0 0 20px rgba(98, 70, 220, 0.22);
         transform: scale(1);
       }
 
       50% {
-        text-shadow: 0 0 10px rgba(123, 104, 238, 0.95), 0 0 26px rgba(106, 90, 205, 0.75), 0 0 44px rgba(72, 61, 139, 0.45);
+        text-shadow: 0 0 10px rgba(142, 110, 255, 0.95), 0 0 26px rgba(106, 90, 205, 0.75), 0 0 44px rgba(98, 70, 220, 0.45);
         transform: scale(1.01);
       }
 
       100% {
-        text-shadow: 0 0 4px rgba(123, 104, 238, 0.6), 0 0 12px rgba(106, 90, 205, 0.45), 0 0 20px rgba(72, 61, 139, 0.22);
+        text-shadow: 0 0 4px rgba(142, 110, 255, 0.6), 0 0 12px rgba(106, 90, 205, 0.45), 0 0 20px rgba(98, 70, 220, 0.22);
         transform: scale(1);
       }
     }
@@ -58,9 +72,37 @@
     #vsh {
       display: block;
       margin: 10px auto;
-      padding: 6px 10px;
-      font-family: inherit;
+      padding: 12px 16px;
+      font: inherit;
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      .shimmer-text { animation: none; }
+    }
+
+    .bottom {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 60px 0 30px;
+      text-align: center;
+    }
+
+    .bottom-links a { display: inline-block; padding: 10px 4px; }
+
+    #installers { margin-top: 28px; overflow-wrap: anywhere; }
+    #installers a { display: inline-block; padding: 10px 8px; }
+    #installers img { vertical-align: middle; margin-right: 8px; }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .badges img { height: 48px; width: auto; }
 
     .main {
       max-width: 980px;
@@ -83,14 +125,20 @@
   <button id="vsh">vsh experience</button>
   <div class="main">
     <h1>ark broke my psp wtf?</h1>
-    <img id="horsie" src="images/image_1.webp" loading="lazy" alt="horsie">
-    <p><span id="install"><a id="install-link" href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-PSP"
-          class="shimmer-text">install ark propely</a></span></p>
+    <img id="horsie" src="images/image_1.webp" alt="horsie">
+    <p><span id="install"><a id="install-link" href="ark5/"
+          class="shimmer-text">install ark properly</a></span></p>
     <p>
       <a href="arkchecker/arkcheck_signed.zip">
-        <img src="images/ARKCHECK.png" alt="download arkcheck" style="max-height: 128px;"><br>
+        <img src="images/ARKCHECK.webp" alt="download arkcheck" width="143" height="80"><br>
         not sure if you have ark installed, download arkcheck
-      </a>
+      </a><br>
+      version 2.0 is new and knows ark-5. if it acts up, try <a href="arkchecker/arkcheck_1.zip">the old one</a>
+    </p>
+    <p id="installers">
+      <a href="ark5/"><img src="images/ark5.png" alt="" width="24" height="24">how to install ark-5</a>
+      <a href="https://beasaus.ark-broke.xyz/"><img src="images/ark5.png" alt="" width="24" height="24">ark-5 updater</a>
+      <a href="https://beasaus.ark-broke.xyz/"><img src="images/kommander.png" alt="" width="58" height="32">kommander shell installer</a>
     </p>
     <noscript><img src="https://lemon-api.the-sauna.icu/noscript.gif?collect-dnt=true" alt=""
         referrerpolicy="no-referrer-when-downgrade"></noscript>
@@ -100,7 +148,9 @@
       document.getElementById('horsie').src = 'images/' + images[randomIndex];
 
       const btn = document.getElementById('vsh');
-      const audio = new Audio('music/loop.wav');
+      const audio = new Audio();
+      audio.preload = 'none';
+      audio.src = audio.canPlayType('audio/ogg; codecs=opus') ? 'music/loop.opus' : 'music/loop.flac';
       audio.loop = true;
       audio.volume = 0.15;
 
@@ -114,8 +164,7 @@
       });
     </script>
   </div>
-  <div
-    style="width: 100%; display: flex; flex-direction: column; align-items: center; margin-top: 60px; margin-bottom: 30px;">
+  <div class="bottom">
     <div class="bottom-links">
       <a href="https://the-sauna.icu/vshbgm/">vshbgm</a>
       <span class="sep">|</span>
@@ -123,9 +172,9 @@
       <span class="sep">|</span>
       <a href="https://the-sauna.icu/DataDexter/">DataDexter</a>
     </div>
-    <div style="display: flex; gap: 10px; margin-top: 12px;">
-      <img src="images/works_on_ark4.png" alt="works on ark4" style="height: 48px;" />
-      <img src="images/works_on_ark5.png" alt="works on ark5" style="height: 48px;" />
+    <div class="badges">
+      <img src="images/works_on_ark4.webp" alt="works on ark-4" width="450" height="83">
+      <img src="images/works_on_ark5.webp" alt="works on ark-5" width="450" height="83">
     </div>
   </div>
 

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to install ARK-5 on a PSP</title>
+  <meta name="description" content="Steps for official firmware, ARK-4, older custom firmware and the PS Vita.">
+  <meta property="og:title" content="How to install ARK-5 on a PSP">
+  <meta property="og:description" content="Steps for official firmware, ARK-4, older custom firmware and the PS Vita.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://ark-broke.xyz/ark5/">
+  <meta property="og:image" content="https://ark-broke.xyz/images/works_on_ark5.png">
+  <meta name="theme-color" content="#111111">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://ark-broke.xyz/ark5/">
+  <link rel="icon" type="image/png" href="../images/icon.png">
+  <style>
+    html { color-scheme: dark; }
+    body { background: #111; color: #ddd; font: 16px/1.5 monospace; margin: 0 auto; max-width: 720px; padding: 12px 16px 40px; overflow-wrap: anywhere; }
+    h1 { font-size: 26px; margin: 20px 0 8px; }
+    h2 { font-size: 19px; margin: 32px 0 6px; }
+    a { color: #b9a5ff; }
+    a:visited { color: #d3a5e8; }
+    li { margin: 6px 0; }
+    ol, ul { padding-left: 28px; }
+    code { background: #222; padding: 1px 4px; }
+  </style>
+</head>
+<body>
+  <p><a href="../">ark broke my psp wtf?</a></p>
+  <h1>How to install ARK-5</h1>
+  <p>ARK-5 comes with an installer called <a href="https://github.com/PSP-Arkfive/FasterARK/releases">FasterARK</a>. What you do depends on what your PSP runs now. You can check that under Settings, System Settings, System Information.</p>
+  <ul>
+    <li><a href="#ofw">Official firmware</a></li>
+    <li><a href="#ark4">ARK-4</a></li>
+    <li><a href="#cfw">PRO, ME or some other older custom firmware</a></li>
+    <li><a href="#vita">PS Vita</a></li>
+    <li><a href="#broken">Help, it broke</a></li>
+  </ul>
+  <p>Charge the battery before you start.</p>
+
+  <h2 id="ofw">Official firmware</h2>
+  <ol>
+    <li>You need version 6.60 or 6.61. If yours is older, download 6.61 for the <a href="http://du01.psp.update.playstation.org/update/psp/image/us/2014_1212_6be8878f475ac5b1a499b95ab2f7d301/EBOOT.PBP">PSP 1000, 2000, 3000 and Street</a> or the <a href="http://du01.psp.update.playstation.org/update/psp/image2/us/2014_1212_fd0f7d0798b4f6e6d32ef95836740527/EBOOT.PBP">PSP Go</a>, save it as <code>PSP/GAME/UPDATE/EBOOT.PBP</code> and run it on the PSP.</li>
+    <li>Download <code>FasterARK_psp_lite.zip</code> from the <a href="https://github.com/PSP-Arkfive/FasterARK/releases">releases page</a>. There's also <code>FasterARK_psp_full.zip</code>, which has the DC10 unbricking tool and a few other extras in it. Either one is fine.</li>
+    <li>Plug the PSP in with USB and unzip the file straight onto the memory stick. If it asks about merging the <code>PSP</code> folder, say yes.</li>
+    <li>On the PSP, go to Game, Memory Stick and run FasterARK. Wait for it to finish.</li>
+    <li>ARK-5 is running now, but it's gone again if you turn the PSP all the way off. Run CustomIPL and install it to make ARK-5 stay. This writes to the PSP's own flash memory, so don't turn it off in the middle.</li>
+  </ol>
+  <p>You can leave CustomIPL out. Then you have to run FasterARK again every time the PSP has been fully off.</p>
+
+  <h2 id="ark4">ARK-4</h2>
+  <p>If the PSP is on wifi, open <code>http://beasaus.ark-broke.xyz/</code> in its browser and pick the ARK-5 updater. That gets you the newest development build. Then run the updater from the Game menu and follow what it says.</p>
+  <p>If you don't have wifi, download <code>ARK_UPDATE.zip</code> from the <a href="https://github.com/PSP-Arkfive/FasterARK/releases">releases page</a>, copy the <code>PSP</code> folder in it to the memory stick and run the updater from there.</p>
+
+  <h2 id="cfw">PRO, ME or some other older custom firmware</h2>
+  <ol>
+    <li>Download <code>FasterARK_psp_full.zip</code> from the <a href="https://github.com/PSP-Arkfive/FasterARK/releases">releases page</a> and unzip it onto the memory stick. The lite one won't do, because you need DC10.</li>
+    <li>Download 6.61 for your model (<a href="#ofw">links above</a>). Put it on the memory stick, outside of any folder, and rename it to <code>661.PBP</code>. On a PSP Go the name is <code>661GO.PBP</code>.</li>
+    <li>Run DC10 from the Game menu and let it install.</li>
+    <li>Run CustomIPL and install New cIPL.</li>
+    <li>Turn the PSP all the way off, then hold L and turn it on.</li>
+    <li>DC10 should start. Choose the first option, Install 6.61 ARK, and wait until it's done.</li>
+  </ol>
+
+  <h2 id="vita">PS Vita</h2>
+  <ol>
+    <li>Install the latest <a href="https://github.com/PSP-Arkfive/NoPspEmuDrmArkMod/releases/latest">NoPspEmuDrm_mod</a>.</li>
+    <li>Download <code>FasterARK_psvita.vpk</code> from the <a href="https://github.com/PSP-Arkfive/FasterARK/releases">releases page</a> and install it with VitaShell.</li>
+    <li>Run FasterARK and choose the first option.</li>
+  </ol>
+  <p>If you're on Adrenaline-ARK, update to Adrenaline-8.</p>
+
+  <h2 id="broken">Help, it broke</h2>
+  <p>If it freezes while starting, a plugin or a setting is probably to blame. Hold Start while it boots to turn the plugins off, or Select to skip the settings.</p>
+  <p>If it won't start at all and you installed New cIPL, hold L while you turn it on. With DC10 on the memory stick you get a menu where you can install 6.61 again.</p>
+  <p>If you never installed New cIPL, you need a Pandora battery or a Baryon Sweeper to get into DC10. The <a href="https://github.com/PSP-Arkfive/Despertar-Del-Cementerio">DC10 page</a> has more about that.</p>
+  <p>If you just can't tell what's installed, run <a href="../arkchecker/arkcheck_signed.zip">arkcheck</a>.</p>
+
+  <p>Most of this comes from the <a href="https://github.com/PSP-Arkfive/FasterARK">FasterARK readme</a> and the <a href="https://github.com/PSP-Arkfive/ARK-5/wiki">ARK-5 wiki</a>. If you want ARK-4, it has <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-PSP">its own guide</a>.</p>
+</body>
+</html>
