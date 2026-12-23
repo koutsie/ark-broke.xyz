@@ -16,168 +16,65 @@
   <link rel="icon" href="images/icon.png">
   <script data-collect-dnt="true" async src="https://lemon-api.the-sauna.icu/latest.js"></script>
   <style>
-    :root { color-scheme: dark; }
-
-    body {
-      font-family: "Courier New", Courier, monospace;
-      color: #ddd;
-      background: #111;
-    }
-
+    html { color-scheme: dark; }
+    body { background: #111; color: #ddd; font: 16px "Courier New", Courier, monospace; margin: 0; padding: 12px; text-align: center; }
     a { color: #b9a5ff; }
-
     a:visited { color: #d3a5e8; }
-
-    .shimmer-text {
-      display: inline-block;
-      font-size: 1.65em;
-      color: #d9ccff;
-      font-weight: 700;
-      text-decoration: underline;
-      text-decoration-thickness: 2px;
-      text-underline-offset: 6px;
-      padding: 10px 18px;
-      border-radius: 8px;
-      background: transparent;
-      text-shadow:
-        0 0 6px rgba(142, 110, 255, 0.85),
-        0 0 16px rgba(106, 90, 205, 0.6),
-        0 0 30px rgba(98, 70, 220, 0.35);
-      transition: text-shadow 0.4s ease, transform 0.4s ease;
-      animation: glow 3s ease-in-out infinite;
-    }
-
-    @keyframes glow {
-      0% {
-        text-shadow: 0 0 4px rgba(142, 110, 255, 0.6), 0 0 12px rgba(106, 90, 205, 0.45), 0 0 20px rgba(98, 70, 220, 0.22);
-        transform: scale(1);
-      }
-
-      50% {
-        text-shadow: 0 0 10px rgba(142, 110, 255, 0.95), 0 0 26px rgba(106, 90, 205, 0.75), 0 0 44px rgba(98, 70, 220, 0.45);
-        transform: scale(1.01);
-      }
-
-      100% {
-        text-shadow: 0 0 4px rgba(142, 110, 255, 0.6), 0 0 12px rgba(106, 90, 205, 0.45), 0 0 20px rgba(98, 70, 220, 0.22);
-        transform: scale(1);
-      }
-    }
-
-    .bottom-links .sep {
-      opacity: 0.6;
-      padding: 0 2px;
-    }
-
-    #vsh {
-      display: block;
-      margin: 10px auto;
-      padding: 12px 16px;
-      font: inherit;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .shimmer-text { animation: none; }
-    }
-
-    .bottom {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      margin: 60px 0 30px;
-      text-align: center;
-    }
-
-    .bottom-links a { display: inline-block; padding: 10px 4px; }
-
-    #installers { margin-top: 28px; overflow-wrap: anywhere; }
-    #installers a { display: inline-block; padding: 10px 8px; }
-    #installers img { vertical-align: middle; margin-right: 8px; }
-
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 12px;
-    }
-
-    .badges img { height: 48px; width: auto; }
-
-    .main {
-      max-width: 980px;
-      margin: 0 auto;
-      text-align: center;
-      padding: 8px 12px;
-    }
-
-    #horsie {
-      display: block;
-      margin: 8px auto 18px auto;
-      max-width: 100%;
-      height: auto;
-      max-height: 128px;
-    }
+    p { margin: 24px 0; }
+    #vsh { font: inherit; padding: 12px 16px; }
+    #horsie { max-width: 100%; max-height: 128px; }
+    #install { font-size: 26px; font-weight: bold; }
+    .app { display: inline-block; margin: 8px 16px; width: 220px; }
+    .badge { margin: 4px; }
   </style>
 </head>
 
 <body>
   <button id="vsh">vsh experience</button>
-  <div class="main">
-    <h1>ark broke my psp wtf?</h1>
-    <img id="horsie" src="images/image_1.webp" alt="horsie">
-    <p><span id="install"><a id="install-link" href="ark5/"
-          class="shimmer-text">install ark properly</a></span></p>
-    <p>
-      <a href="arkchecker/arkcheck_signed.zip">
-        <img src="images/ARKCHECK.webp" alt="download arkcheck" width="143" height="80"><br>
-        not sure if you have ark installed, download arkcheck
-      </a><br>
-      version 2.0 is new and knows ark-5. if it acts up, try <a href="arkchecker/arkcheck_1.zip">the old one</a>
-    </p>
-    <p id="installers">
-      <a href="ark5/"><img src="images/ark5.png" alt="" width="24" height="24">how to install ark-5</a>
-      <a href="https://beasaus.ark-broke.xyz/"><img src="images/ark5.png" alt="" width="24" height="24">ark-5 updater</a>
-      <a href="https://beasaus.ark-broke.xyz/"><img src="images/kommander.png" alt="" width="58" height="32">kommander shell installer</a>
-    </p>
-    <noscript><img src="https://lemon-api.the-sauna.icu/noscript.gif?collect-dnt=true" alt=""
-        referrerpolicy="no-referrer-when-downgrade"></noscript>
-    <script>
-      const images = ['image_0.webp', 'image_1.webp', 'image_2.webp'];
-      const randomIndex = Math.floor(Math.random() * images.length);
-      document.getElementById('horsie').src = 'images/' + images[randomIndex];
+  <h1>ark broke my psp wtf?</h1>
+  <img id="horsie" src="images/image_1.webp" alt="horsie">
+  <p><a id="install" href="ark5/">install ark properly</a></p>
+  <p>
+    <a href="arkchecker/arkcheck_signed.zip"><img src="images/ARKCHECK.webp" alt="" width="143" height="80"><br>
+    not sure if you have ark installed, download arkcheck</a><br>
+    <a href="arkchecker/arkcheck_1.zip">old version</a>
+  </p>
+  <p>
+    <a class="app" href="https://beasaus.ark-broke.xyz/"><img src="images/ark5.webp" alt="" width="144" height="80"><br>ark-5 updater</a>
+    <a class="app" href="https://beasaus.ark-broke.xyz/"><img src="images/kommander.webp" alt="" width="144" height="80"><br>kommander shell</a>
+  </p>
+  <p>
+    <a href="https://the-sauna.icu/vshbgm/">vshbgm</a> |
+    <a href="https://the-sauna.icu/64kformat/">64kformat</a> |
+    <a href="https://the-sauna.icu/DataDexter/">DataDexter</a>
+  </p>
+  <p>
+    <img class="badge" src="images/works_on_ark4.webp" alt="works on ark-4" width="260" height="48">
+    <img class="badge" src="images/works_on_ark5.webp" alt="works on ark-5" width="260" height="48">
+  </p>
+  <noscript><img src="https://lemon-api.the-sauna.icu/noscript.gif?collect-dnt=true" alt=""
+      referrerpolicy="no-referrer-when-downgrade"></noscript>
+  <script>
+    const images = ['image_0.webp', 'image_1.webp', 'image_2.webp'];
+    const randomIndex = Math.floor(Math.random() * images.length);
+    document.getElementById('horsie').src = 'images/' + images[randomIndex];
 
-      const btn = document.getElementById('vsh');
-      const audio = new Audio();
-      audio.preload = 'none';
-      audio.src = audio.canPlayType('audio/ogg; codecs=opus') ? 'music/loop.opus' : 'music/loop.flac';
-      audio.loop = true;
-      audio.volume = 0.15;
+    const btn = document.getElementById('vsh');
+    const audio = new Audio();
+    audio.preload = 'none';
+    audio.src = audio.canPlayType('audio/ogg; codecs=opus') ? 'music/loop.opus' : 'music/loop.flac';
+    audio.loop = true;
+    audio.volume = 0.15;
 
-      btn.addEventListener('click', () => {
-        if (audio.paused) {
-          audio.play();
-        } else {
-          audio.pause();
-          audio.currentTime = 0;
-        }
-      });
-    </script>
-  </div>
-  <div class="bottom">
-    <div class="bottom-links">
-      <a href="https://the-sauna.icu/vshbgm/">vshbgm</a>
-      <span class="sep">|</span>
-      <a href="https://the-sauna.icu/64kformat/">64kformat</a>
-      <span class="sep">|</span>
-      <a href="https://the-sauna.icu/DataDexter/">DataDexter</a>
-    </div>
-    <div class="badges">
-      <img src="images/works_on_ark4.webp" alt="works on ark-4" width="450" height="83">
-      <img src="images/works_on_ark5.webp" alt="works on ark-5" width="450" height="83">
-    </div>
-  </div>
-
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+      } else {
+        audio.pause();
+        audio.currentTime = 0;
+      }
+    });
+  </script>
 </body>
 
 </html>
